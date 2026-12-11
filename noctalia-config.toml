@@ -260,7 +260,7 @@ terminal_colors = "palette"
 wallpaper_scheme = "vibrant"
 
     [theme.templates]
-    builtin_ids = [ "alacritty", "cava", "luciole", "niri" ]
+    builtin_ids = [ "alacritty", "cava", "mango" ]
     community_ids = [ "neovim", "heroiclauncher" ]
 
 [wallpaper]
